@@ -13,6 +13,9 @@ Rectangle {
     property alias actionButton: _actionButton
     property alias dismissButton: _dismissButton
     property alias closeIcon: _closeIcon
+    property alias maximumLineCount: _text.maximumLineCount
+    property alias elide: _text.elide
+    readonly property alias truncated: _text.truncated
 
     property int severity: Alert.Severity.Info
     property int variant: Alert.Variant.Filled
